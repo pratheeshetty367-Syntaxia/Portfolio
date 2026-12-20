@@ -13,7 +13,7 @@ bio: "Motivated MCA student with a strong foundation in Java, Python, MERN stack
   phone: "+91 8618221971",
   linkedin: "https://linkedin.com/in/pratheeksha-shetty-a1a89b37b",
   github: "https://github.com/pratheeshetty367-Syntaxia",
-  resumePdf: "public/resume.pdf",      // ← Put your resume as public/resume.pdf
+  resumePdf: "/resume.pdf",
 
   skills: [
      { name: "MySQL", icon: "🗄️", level: 90 },
