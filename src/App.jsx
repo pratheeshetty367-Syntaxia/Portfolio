@@ -120,6 +120,33 @@ bio: "Motivated MCA student with a strong foundation in Java, Python, MERN stack
 
   ],
 
+  researchPapers: [
+    {
+      title: "Lead-Time Oceanic Predictor Importance Analysis for Extreme El Niño Using XGBoost and SHAP",
+      conference: "IEEE-Sponsored International Conference on NexGen Networks and Cybernetics (IC2NC 2026)",
+      date: "December 2–4, 2026",
+      location: "Nandha Engineering College, Erode, India",
+      description:
+        "Research on explainable machine learning for extreme El Niño prediction at 3-, 6-, 9- and 12-month lead times. Uses class-weighted XGBoost, Leave-One-Out Cross-Validation and SHAP to analyse the contribution of oceanic predictors.",
+      tech: ["Explainable AI", "XGBoost", "SHAP", "Python", "Climate Prediction"],
+      certificate: "/certificates/el-nino-certificate.webp",
+      certificateLabel: "View presentation certificate",
+      color: "#0EA5E9",
+    },
+    {
+      title: "An End-to-End Resume-Job Description Matching Framework: A Comparative Analysis of TF-IDF and MiniLM-Based Machine Learning Models",
+      conference: "4th International Conference on Intelligent Cyber Physical System and Internet of Things (ICoICI 2026)",
+      date: "September 1–3, 2026",
+      location: "JCT College of Engineering and Technology, Coimbatore, India",
+      description:
+        "A comparative study of TF-IDF and MiniLM-based machine learning approaches for matching resumes with job descriptions.",
+      tech: ["Natural Language Processing", "TF-IDF", "MiniLM", "Machine Learning", "Semantic Matching"],
+      certificate: "/certificates/resume-jd-certificate.pdf",
+      certificateLabel: "View presentation certificate",
+      color: "#7C3AED",
+    },
+  ],
+
   certifications: [
     { title: "Cloud Computing & Distributed Systems", icon: "☁️" },
     { title: "Microsoft Applied AI", icon: "🤖" },
@@ -159,7 +186,7 @@ function Navbar() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  const links = ["Home", "About", "Skills", "Education", "Projects", "Contact"];
+  const links = ["Home", "About", "Skills", "Education", "Projects", "Research", "Contact"];
 
   return (
     <nav className={`navbar ${scrolled ? "navbar--scrolled" : ""}`}>
@@ -459,6 +486,52 @@ function Projects() {
                     <span className="project-link project-link--soon">Live Demo coming soon</span>
                   )}
                   
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+// ─── RESEARCH & PUBLICATIONS ──────────────────────────────────────────────────
+function Research() {
+  const [ref, inView] = useInView();
+  return (
+    <section id="research" className="section projects">
+      <div ref={ref} className={`container fade-in ${inView ? "fade-in--visible" : ""}`}>
+        <h2 className="section-title">Research <span className="accent">Papers</span></h2>
+        <p className="section-sub">Conference presentations and academic research.</p>
+        <div className="projects-grid">
+          {PORTFOLIO.researchPapers.map((paper, i) => (
+            <div key={paper.title} className="project-card" style={{ "--card-color": paper.color }}>
+              <div className="project-card__glow" />
+              <div className="project-card__body">
+                <div className="project-card__header">
+                  <h3 className="project-card__title">{paper.title}</h3>
+                  <p className="project-card__subtitle">{paper.conference}</p>
+                </div>
+                <p className="project-card__desc">{paper.description}</p>
+                <p className="project-card__desc">
+                  <strong>Presented:</strong> {paper.date}<br />
+                  <strong>Venue:</strong> {paper.location}
+                </p>
+                <div className="project-card__tech">
+                  {paper.tech.map((item) => (
+                    <span key={item} className="tech-tag">{item}</span>
+                  ))}
+                </div>
+                <div className="project-card__links">
+                  <a
+                    href={paper.certificate}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="project-link project-link--live"
+                  >
+                    📄 {paper.certificateLabel} ↗
+                  </a>
                 </div>
               </div>
             </div>
