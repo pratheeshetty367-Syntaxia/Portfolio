@@ -654,6 +654,7 @@ export default function App() {
       <Skills />
       <Education />
       <Projects />
+      <Research />
       <Extras />
       <Contact />
       <Footer />
