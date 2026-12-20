@@ -129,7 +129,7 @@ bio: "Motivated MCA student with a strong foundation in Java, Python, MERN stack
       description:
         "Research on explainable machine learning for extreme El Niño prediction at 3-, 6-, 9- and 12-month lead times. Uses class-weighted XGBoost, Leave-One-Out Cross-Validation and SHAP to analyse the contribution of oceanic predictors.",
       tech: ["Explainable AI", "XGBoost", "SHAP", "Python", "Climate Prediction"],
-      certificate: "/certificates/el-nino-certificate.webp",
+      certificate: "/certificates/el-nino-certificate.jpg",
       certificateLabel: "View presentation certificate",
       color: "#0EA5E9",
     },
