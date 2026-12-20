@@ -124,12 +124,12 @@ bio: "Motivated MCA student with a strong foundation in Java, Python, MERN stack
     { title: "Cloud Computing & Distributed Systems", icon: "☁️" },
     { title: "Microsoft Applied AI", icon: "🤖" },
     { title: "Diploma in Computer Applications (DCA)", icon: "🎓" },
-    { title: "Salesforce AI associate badge"}
+    { title: "Salesforce AI associate badge", icon: "🏅" }
   ],
 
   achievements: [
-    "🥇 1st place – Pick and Speak competition (strong communication & presentation skills)",
-    "🏅 Best Participant – Mahindra Pride Classroom & Naandi Foundation",
+    { text: "🥇 1st place – Pick and Speak competition (strong communication & presentation skills)", icon: "🥇" },
+    { text: "🏅 Best Participant – Mahindra Pride Classroom & Naandi Foundation", icon: "🏅" },
   ],
 };
 
@@ -491,8 +491,11 @@ function Extras() {
             <h2 className="section-title"><span className="accent">Achievements</span></h2>
             <div className="achievement-list">
               {PORTFOLIO.achievements.map((a, i) => (
-                <div key={i} className="achievement-card">{a}</div>
-              ))}
+  <div key={i} className="achievement-card">
+    <span>{a.icon}</span>
+    <span>{a.text}</span>
+  </div>
+))}
             </div>
           </div>
         </div>
